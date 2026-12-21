@@ -9,5 +9,6 @@
   "scripts": {
     "test": "playwright test",
     "validate": "playwright test --list"
+    
   }
 }
